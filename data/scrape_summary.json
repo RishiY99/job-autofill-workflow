@@ -1,0 +1,83 @@
+{
+  "generated_at": "2026-12-28T04:51:06.208834+00:00",
+  "total_raw_scraped": 4824,
+  "total_matched_before_dedup": 130,
+  "total_matched_unique": 126,
+  "by_source": {
+    "wellfound": 45,
+    "internshala": 16,
+    "himalayas": 63,
+    "weworkremotely": 1,
+    "remoteok": 1
+  },
+  "by_fit_tier": {
+    "exact_1yr": 58,
+    "stretch_2yr": 14,
+    "unspecified_non_senior": 54
+  },
+  "by_location_tag": {
+    "Pune": 9,
+    "Mumbai": 8,
+    "Remote/Hybrid": 7,
+    "Remote (India/Global)": 86,
+    "Remote (India)": 1,
+    "Remote (Check Eligibility)": 18,
+    "Remote (Worldwide)": 6
+  },
+  "source_details": [
+    {
+      "source": "arbeitnow",
+      "pages_fetched": 12,
+      "raw_count": 2820,
+      "errors": []
+    },
+    {
+      "source": "hasjob",
+      "pages_fetched": 1,
+      "raw_count": 23,
+      "errors": []
+    },
+    {
+      "source": "himalayas",
+      "pages_fetched": 36,
+      "raw_count": 688,
+      "errors": []
+    },
+    {
+      "source": "internshala",
+      "pages_fetched": 12,
+      "raw_count": 194,
+      "errors": []
+    },
+    {
+      "source": "jobicy",
+      "pages_fetched": 5,
+      "raw_count": 117,
+      "errors": []
+    },
+    {
+      "source": "remoteok",
+      "pages_fetched": 1,
+      "raw_count": 100,
+      "errors": []
+    },
+    {
+      "source": "remotive",
+      "pages_fetched": 4,
+      "raw_count": 11,
+      "errors": []
+    },
+    {
+      "source": "wellfound",
+      "pages_fetched": 51,
+      "raw_count": 579,
+      "errors": []
+    },
+    {
+      "source": "weworkremotely",
+      "pages_fetched": 2,
+      "raw_count": 292,
+      "errors": []
+    }
+  ]
+}

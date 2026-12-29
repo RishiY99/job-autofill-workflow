@@ -1,0 +1,61 @@
+{
+  "personal": {
+    "full_name": "",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "phone_country_code": "+91",
+    "phone": "",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "country": "India",
+    "postal_code": "",
+    "address": "",
+    "location_full": "Pune, Maharashtra, India"
+  },
+  "links": {
+    "linkedin": "",
+    "github": "",
+    "portfolio": "",
+    "website": "",
+    "twitter": ""
+  },
+  "experience": {
+    "total_years": "1",
+    "react_years": "1",
+    "current_company": "",
+    "current_title": "React / Frontend Developer",
+    "notice_period": "Immediate",
+    "notice_period_days": "0"
+  },
+  "education": {
+    "degree": "",
+    "college": "",
+    "graduation_year": "",
+    "cgpa": ""
+  },
+  "preferences": {
+    "target_roles": ["React Developer", "Frontend Developer", "Web Developer"],
+    "preferred_locations": ["Pune", "Mumbai", "Remote"],
+    "willing_to_relocate": "Yes",
+    "current_ctc": "",
+    "expected_ctc": ""
+  },
+  "screening_defaults": {
+    "authorized_to_work_india": "Yes",
+    "requires_sponsorship": "No"
+  },
+  "skills": [
+    "React",
+    "JavaScript",
+    "HTML5",
+    "CSS3"
+  ],
+  "resume_path": "",
+  "summary": "",
+  "cover_letter_default": "",
+  "custom_answers": {
+    "are you legally authorized": "Yes",
+    "will you now or in the future require sponsorship": "No"
+  }
+}

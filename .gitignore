@@ -1,0 +1,19 @@
+# Personal data & resumes (keep local only)
+profile.json
+resumes/
+browser_profile/
+
+# Runtime outputs & large raw scrape cache
+data/jobs_all_raw.json
+data/screenshots/
+data/autofill_report.json
+data/action_required.json
+data/fallback_queue.json
+
+# Python / OS noise
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.DS_Store

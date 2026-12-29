@@ -1,0 +1,2893 @@
+{
+  "generated_at": "2026-12-28T04:51:06.208834+00:00",
+  "criteria": {
+    "roles": [
+      "React Developer",
+      "Frontend Developer",
+      "Web Developer"
+    ],
+    "experience_years": 1,
+    "locations": [
+      "Pune",
+      "Mumbai",
+      "Remote (India/Worldwide)"
+    ],
+    "excluded": [
+      "internships",
+      "react_native"
+    ],
+    "include_stretch_2yr": true
+  },
+  "total_matched": 95,
+  "jobs": [
+    {
+      "id": 1,
+      "source": "internshala",
+      "title": "Front End Developer",
+      "company": "HOUSE OF NIKKI",
+      "location": "Pune (Hybrid), Pune",
+      "location_tags": [
+        "Pune",
+        "Remote/Hybrid"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 95,
+      "salary": "",
+      "posted_at": "2 weeks ago",
+      "job_url": "https://internshala.com/job/detail/front-end-developer-job-in-pune-at-house-of-nikki1796890961",
+      "apply_url": "https://internshala.com/job/detail/front-end-developer-job-in-pune-at-house-of-nikki1796890961",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Pune,Remote/Hybrid",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 2,
+      "source": "internshala",
+      "title": "Frontend Engineer",
+      "company": "Honhr",
+      "location": "Chennai, Delhi, Kolkata, Mumbai, Bangalore, Chennai, Delhi, Kolkata, Mumbai, Bangalore",
+      "location_tags": [
+        "Mumbai"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 95,
+      "salary": "",
+      "posted_at": "3 weeks ago",
+      "job_url": "https://internshala.com/job/detail/frontend-engineer-job-in-multiple-locations-at-honhr1796458767",
+      "apply_url": "https://internshala.com/job/detail/frontend-engineer-job-in-multiple-locations-at-honhr1796458767",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Mumbai",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 3,
+      "source": "internshala",
+      "title": "Junior Front End Developer",
+      "company": "Zedex Info Private Limited",
+      "location": "Mumbai",
+      "location_tags": [
+        "Mumbai"
+      ],
+      "experience": "Fresher / 0-1 yr",
+      "fit_tier": "exact_1yr",
+      "match_score": 95,
+      "salary": "₹ 2,00,000 - 3,00,000 ₹ 2,00,000 - 3,00,000 /year",
+      "posted_at": "1 week ago",
+      "job_url": "https://internshala.com/job/detail/fresher-junior-front-end-developer-job-in-mumbai-at-zedex-info-private-limited1797229791",
+      "apply_url": "https://internshala.com/job/detail/fresher-junior-front-end-developer-job-in-mumbai-at-zedex-info-private-limited1797229791",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Mumbai",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 4,
+      "source": "wellfound",
+      "title": "Frontend Developer",
+      "company": "Nomsans Creative Services",
+      "location": "Mumbai",
+      "location_tags": [
+        "Mumbai"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 95,
+      "salary": "₹1.8L – ₹3.6L",
+      "posted_at": "2020-10-23",
+      "job_url": "https://wellfound.com/jobs/677003-frontend-developer",
+      "apply_url": "https://wellfound.com/jobs/677003-frontend-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Mumbai",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 5,
+      "source": "himalayas",
+      "title": "Fresher React JS Developer",
+      "company": "Rezifi",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Entry-level",
+      "fit_tier": "exact_1yr",
+      "match_score": 90,
+      "salary": "INR 800000-1000000 annual",
+      "posted_at": "2026-12-19",
+      "job_url": "https://himalayas.app/companies/rezifi/jobs/fresher-react-js-developer",
+      "apply_url": "https://himalayas.app/companies/rezifi/jobs/fresher-react-js-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [
+        "React-Developer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "React-Frontend-Engineer",
+        "Front-End-Developer",
+        "Frontend-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 6,
+      "source": "himalayas",
+      "title": "React JS Developer",
+      "company": "Rajyug IT Solutions Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Entry-level",
+      "fit_tier": "exact_1yr",
+      "match_score": 90,
+      "salary": "",
+      "posted_at": "2026-12-24",
+      "job_url": "https://himalayas.app/companies/rajyug-it-solutions-pvt-ltd/jobs/react-js-developer",
+      "apply_url": "https://himalayas.app/companies/rajyug-it-solutions-pvt-ltd/jobs/react-js-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [
+        "React-Developer",
+        "Front-End-Developer",
+        "JavaScript-Developer",
+        "Web-Developer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "React-Frontend-Engineer",
+        "React-Software-Engineer",
+        "React-Engineer",
+        "Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 7,
+      "source": "internshala",
+      "title": "React Developer",
+      "company": "SHOPNAVI",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 90,
+      "salary": "",
+      "posted_at": "5 days ago",
+      "job_url": "https://internshala.com/job/detail/remote-react-developer-job-at-shopnavi1797917813",
+      "apply_url": "https://internshala.com/job/detail/remote-react-developer-job-at-shopnavi1797917813",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 8,
+      "source": "wellfound",
+      "title": "Frontend engineer",
+      "company": "Modstack.dev",
+      "location": "India (Remote: Remote)",
+      "location_tags": [
+        "Remote (India)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 90,
+      "salary": "₹30,000 – ₹80,000 • No equity",
+      "posted_at": "2025-09-05",
+      "job_url": "https://wellfound.com/jobs/3129305-frontend-engineer",
+      "apply_url": "https://wellfound.com/jobs/3129305-frontend-engineer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_india",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 9,
+      "source": "wellfound",
+      "title": "MERN Stack Developer",
+      "company": "AXS Solutions and Consulting",
+      "location": "Mumbai",
+      "location_tags": [
+        "Mumbai"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 90,
+      "salary": "₹4L – ₹6L",
+      "posted_at": "2026-09-11",
+      "job_url": "https://wellfound.com/jobs/4703972-mern-stack-developer",
+      "apply_url": "https://wellfound.com/jobs/4703972-mern-stack-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Mumbai",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Full-Stack Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 10,
+      "source": "wellfound",
+      "title": "Next.js Developer",
+      "company": "AIKing Solutions",
+      "location": "Pune (Remote: Remote)",
+      "location_tags": [
+        "Pune",
+        "Remote/Hybrid"
+      ],
+      "experience": "0+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 90,
+      "salary": "₹1L – ₹1.2L • No equity",
+      "posted_at": "2026-12-05",
+      "job_url": "https://wellfound.com/jobs/5238073-next-js-developer",
+      "apply_url": "https://wellfound.com/jobs/5238073-next-js-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Pune,Remote/Hybrid",
+        "exp_ok(0.0-+)"
+      ],
+      "tags": [
+        "Software Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 11,
+      "source": "himalayas",
+      "title": "Junior Frontend Web Developer",
+      "company": "BuildBear Labs",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Entry-level",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "",
+      "posted_at": "2026-12-11",
+      "job_url": "https://himalayas.app/companies/buildbear-labs/jobs/junior-frontend-web-developer",
+      "apply_url": "https://himalayas.app/companies/buildbear-labs/jobs/junior-frontend-web-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Web-Developer",
+        "Frontend-Engineer",
+        "Web-Development"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 12,
+      "source": "internshala",
+      "title": "Front End Developer",
+      "company": "SHOPNAVI",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "",
+      "posted_at": "5 days ago",
+      "job_url": "https://internshala.com/job/detail/remote-front-end-developer-job-at-shopnavi1797865726",
+      "apply_url": "https://internshala.com/job/detail/remote-front-end-developer-job-at-shopnavi1797865726",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 13,
+      "source": "internshala",
+      "title": "Front End Development",
+      "company": "INFINEXA LEARNING SOLUTIONS PRIVATE LIMITED",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "₹ 10,000 - 15,000 /month",
+      "posted_at": "Few hours ago",
+      "job_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-infinexa-learning-solutions-private-limited1798401508",
+      "apply_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-infinexa-learning-solutions-private-limited1798401508",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 14,
+      "source": "internshala",
+      "title": "Front End Development",
+      "company": "NayePankh Foundation",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "Unpaid",
+      "posted_at": "4 days ago",
+      "job_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-nayepankh-foundation1798011567",
+      "apply_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-nayepankh-foundation1798011567",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 15,
+      "source": "internshala",
+      "title": "Front End Development",
+      "company": "Queens Of Change Foundation",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "Unpaid",
+      "posted_at": "4 days ago",
+      "job_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-queens-of-change-foundation1798011265",
+      "apply_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-queens-of-change-foundation1798011265",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 16,
+      "source": "internshala",
+      "title": "Front End Development",
+      "company": "Pledge India Foundation",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "Unpaid",
+      "posted_at": "5 days ago",
+      "job_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-pledge-india-foundation1797922396",
+      "apply_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-pledge-india-foundation1797922396",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 17,
+      "source": "internshala",
+      "title": "Front End Development",
+      "company": "Women First India Foundation",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "Unpaid",
+      "posted_at": "7 days ago",
+      "job_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-women-first-india-foundation1797826587",
+      "apply_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-women-first-india-foundation1797826587",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 18,
+      "source": "internshala",
+      "title": "Front End Development",
+      "company": "Basti Ki Pathshala Foundation",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "Unpaid",
+      "posted_at": "5 days ago",
+      "job_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-basti-ki-pathshala-foundation1797923951",
+      "apply_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-basti-ki-pathshala-foundation1797923951",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 19,
+      "source": "internshala",
+      "title": "Front End Development",
+      "company": "She Can Foundation",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "Unpaid",
+      "posted_at": "1 week ago",
+      "job_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-she-can-foundation1797324179",
+      "apply_url": "https://internshala.com/internship/detail/work-from-home-front-end-development-internship-at-she-can-foundation1797324179",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 20,
+      "source": "internshala",
+      "title": "Junior Front End Developer",
+      "company": "SHOPNAVI",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "",
+      "posted_at": "5 days ago",
+      "job_url": "https://internshala.com/job/detail/remote-junior-front-end-developer-job-at-shopnavi1797918322",
+      "apply_url": "https://internshala.com/job/detail/remote-junior-front-end-developer-job-at-shopnavi1797918322",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 21,
+      "source": "wellfound",
+      "title": "Front End Developer",
+      "company": "AI Technology & Systems",
+      "location": "India (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "₹8L – ₹12L • 0.1% – 0.5%",
+      "posted_at": "2024-01-01",
+      "job_url": "https://wellfound.com/jobs/2305972-front-end-developer",
+      "apply_url": "https://wellfound.com/jobs/2305972-front-end-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 22,
+      "source": "wellfound",
+      "title": "Front-End Developer (ReactJS)",
+      "company": "Bhumio",
+      "location": "Rajkot, Ahmedabad, Vadodara (Remote: India, Bhutan)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "₹4L – ₹5L • No equity",
+      "posted_at": "2026-10-09",
+      "job_url": "https://wellfound.com/jobs/3833952-front-end-developer-reactjs",
+      "apply_url": "https://wellfound.com/jobs/3833952-front-end-developer-reactjs",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 23,
+      "source": "wellfound",
+      "title": "Front-end Developer (only for folks graduated in 2026 or earlier)",
+      "company": "POOLit",
+      "location": "New Delhi (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "0+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "₹4L – ₹5.5L • No equity",
+      "posted_at": "2026-10-11",
+      "job_url": "https://wellfound.com/jobs/80848-front-end-developer-only-for-folks-graduated-in-2026-or-earlier",
+      "apply_url": "https://wellfound.com/jobs/80848-front-end-developer-only-for-folks-graduated-in-2026-or-earlier",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 24,
+      "source": "wellfound",
+      "title": "Frontend Engineer",
+      "company": "WeKnow Group",
+      "location": "Bangalore Urban (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "₹11L – ₹15L • No equity",
+      "posted_at": "2026-12-11",
+      "job_url": "https://wellfound.com/jobs/4014774-frontend-engineer",
+      "apply_url": "https://wellfound.com/jobs/4014774-frontend-engineer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 25,
+      "source": "wellfound",
+      "title": "Full-Stack Engineer, Frontend and Design",
+      "company": "Recollia",
+      "location": "Chennai (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "0+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 85,
+      "salary": "",
+      "posted_at": "2026-09-30",
+      "job_url": "https://wellfound.com/jobs/4787237-full-stack-engineer-frontend-and-design",
+      "apply_url": "https://wellfound.com/jobs/4787237-full-stack-engineer-frontend-and-design",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-+)"
+      ],
+      "tags": [
+        "Full-Stack Engineer",
+        "internship"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 26,
+      "source": "himalayas",
+      "title": "Junior Full-Stack Web Developer",
+      "company": "AURIC",
+      "location": "Remote (Indonesia, Philippines)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Entry-level",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "USD 6-10 hourly",
+      "posted_at": "2026-11-28",
+      "job_url": "https://himalayas.app/companies/auric/jobs/junior-full-stack-web-developer",
+      "apply_url": "https://himalayas.app/companies/auric/jobs/junior-full-stack-web-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [
+        "Full-Stack-Web-Developer",
+        "Web-Development",
+        "Frontend-Development",
+        "Backend-Development",
+        "Full-Stack-Developer",
+        "Full-Stack-Engineer",
+        "Full-Stack-Developer-React-Node.Js",
+        "Full-Stack-Developer-(Angular-Node)",
+        "Full-Stack-Engineering",
+        "Full-Stack-Developer-(Node.Js-TypeScript)",
+        "Web-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 27,
+      "source": "himalayas",
+      "title": "Junior Web Developer",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Entry-level",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "",
+      "posted_at": "2026-11-29",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/junior-web-developer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/junior-web-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [
+        "Web-Developer",
+        "Software-Developer",
+        "C++-Developer",
+        ".NET-Developer",
+        "WordPress-Developer",
+        "Front-End-Developer",
+        "Full-Stack-Web-Developer",
+        "Backend-Web-Developer",
+        "Developer",
+        "Web-Development"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 28,
+      "source": "himalayas",
+      "title": "Web Developer (India)",
+      "company": "24 Hours Group",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Entry-level",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "",
+      "posted_at": "2026-12-16",
+      "job_url": "https://himalayas.app/companies/24-hours-group/jobs/web-developer-india",
+      "apply_url": "https://himalayas.app/companies/24-hours-group/jobs/web-developer-india?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [
+        "Web-Developer",
+        "Web-Development",
+        "Graphic-Design",
+        "UI-Design",
+        "IT-Web-Developer",
+        "JavaScript-Web-Developer",
+        "Web-Application-Developer",
+        "Web-Development-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 29,
+      "source": "internshala",
+      "title": "Junior Web Developer",
+      "company": "SHOPNAVI",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "",
+      "posted_at": "5 days ago",
+      "job_url": "https://internshala.com/job/detail/remote-junior-web-developer-job-at-shopnavi1797917544",
+      "apply_url": "https://internshala.com/job/detail/remote-junior-web-developer-job-at-shopnavi1797917544",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 30,
+      "source": "internshala",
+      "title": "Web Developer",
+      "company": "WTB Tourism (Dubai, United Arab Emirates)",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "",
+      "posted_at": "5 days ago",
+      "job_url": "https://internshala.com/job/detail/remote-web-developer-job-at-wtb-tourism1797917047",
+      "apply_url": "https://internshala.com/job/detail/remote-web-developer-job-at-wtb-tourism1797917047",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 31,
+      "source": "internshala",
+      "title": "Web Developer",
+      "company": "SHOPNAVI",
+      "location": "Work from home",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Fresher",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "",
+      "posted_at": "5 days ago",
+      "job_url": "https://internshala.com/job/detail/remote-web-developer-job-at-shopnavi1797865458",
+      "apply_url": "https://internshala.com/job/detail/remote-web-developer-job-at-shopnavi1797865458",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-1.0)"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 32,
+      "source": "wellfound",
+      "title": "Full Stack Web Developer",
+      "company": "TechOrCoffee",
+      "location": "Bengaluru (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "0+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "₹10L – ₹18L • No equity",
+      "posted_at": "2026-12-09",
+      "job_url": "https://wellfound.com/jobs/5245538-full-stack-web-developer",
+      "apply_url": "https://wellfound.com/jobs/5245538-full-stack-web-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(0.0-+)"
+      ],
+      "tags": [
+        "Software Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 33,
+      "source": "wellfound",
+      "title": "Full-Stack Developer (Python + React)",
+      "company": "monefy",
+      "location": "Brasov (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "$24k – $36k",
+      "posted_at": "2026-08-28",
+      "job_url": "https://wellfound.com/jobs/4644188-full-stack-developer-python-react",
+      "apply_url": "https://wellfound.com/jobs/4644188-full-stack-developer-python-react",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Full-Stack Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 34,
+      "source": "wellfound",
+      "title": "FullStack Web Developer",
+      "company": "AVYAM LABS",
+      "location": "Ahmedabad (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "No equity",
+      "posted_at": "2026-10-13",
+      "job_url": "https://wellfound.com/jobs/4829673-fullstack-web-developer",
+      "apply_url": "https://wellfound.com/jobs/4829673-fullstack-web-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Full-Stack Engineer",
+        "internship"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 35,
+      "source": "wellfound",
+      "title": "Junior Next.js Developer",
+      "company": "Quixta",
+      "location": "Bengaluru (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 80,
+      "salary": "₹8L – ₹11L • No equity",
+      "posted_at": "2026-10-30",
+      "job_url": "https://wellfound.com/jobs/4943180-junior-next-js-developer",
+      "apply_url": "https://wellfound.com/jobs/4943180-junior-next-js-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 36,
+      "source": "wellfound",
+      "title": "Frontend Developer",
+      "company": "Trimpixel",
+      "location": "Bangalore Urban (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 75,
+      "salary": "₹5L – ₹25L",
+      "posted_at": "2022-07-04",
+      "job_url": "https://wellfound.com/jobs/1730232-frontend-developer",
+      "apply_url": "https://wellfound.com/jobs/1730232-frontend-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 37,
+      "source": "wellfound",
+      "title": "Frontend Engineer",
+      "company": "SKT AI LABS",
+      "location": "Madhya Pradesh (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "0+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 75,
+      "salary": "$13k – $34k • No equity",
+      "posted_at": "2026-12-24",
+      "job_url": "https://wellfound.com/jobs/5389624-frontend-engineer",
+      "apply_url": "https://wellfound.com/jobs/5389624-frontend-engineer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_ok(0.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "internship"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 38,
+      "source": "wellfound",
+      "title": "Frontend Engineer (AI Evaluation)",
+      "company": "Scrini Ai",
+      "location": "Noida (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "1+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 75,
+      "salary": "$120k – $200k • No equity",
+      "posted_at": "2026-12-27",
+      "job_url": "https://wellfound.com/jobs/5431610-frontend-engineer-ai-evaluation",
+      "apply_url": "https://wellfound.com/jobs/5431610-frontend-engineer-ai-evaluation",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_ok(1.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "contract"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 39,
+      "source": "wellfound",
+      "title": "React Frontend Developer",
+      "company": "Steinn Labs",
+      "location": "Pune (Remote: India)",
+      "location_tags": [
+        "Pune",
+        "Remote/Hybrid"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 75,
+      "salary": "₹5L – ₹13L • 1.0% – 2.0%",
+      "posted_at": "2026-11-30",
+      "job_url": "https://wellfound.com/jobs/5149747-react-frontend-developer",
+      "apply_url": "https://wellfound.com/jobs/5149747-react-frontend-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Pune,Remote/Hybrid",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 40,
+      "source": "wellfound",
+      "title": "AI Frontend Engineer",
+      "company": "LearnTube.ai (backed by Google)",
+      "location": "Mumbai (Remote: India)",
+      "location_tags": [
+        "Mumbai",
+        "Remote/Hybrid"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 70,
+      "salary": "₹20L – ₹50L • 0.01% – 0.2%",
+      "posted_at": "2026-12-22",
+      "job_url": "https://wellfound.com/jobs/5377272-ai-frontend-engineer",
+      "apply_url": "https://wellfound.com/jobs/5377272-ai-frontend-engineer",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Mumbai,Remote/Hybrid",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 41,
+      "source": "wellfound",
+      "title": "Full-Stack Developer: help ship a real CRM built with AI (Next.js + Supabase)",
+      "company": "Nova Legal Funding",
+      "location": "Los Angeles (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "0+ years",
+      "fit_tier": "exact_1yr",
+      "match_score": 70,
+      "salary": "$70k – $130k • No equity",
+      "posted_at": "2026-10-29",
+      "job_url": "https://wellfound.com/jobs/4903378-full-stack-developer-help-ship-a-real-crm-built-with-ai-next-js-supabase",
+      "apply_url": "https://wellfound.com/jobs/4903378-full-stack-developer-help-ship-a-real-crm-built-with-ai-next-js-supabase",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_ok(0.0-+)"
+      ],
+      "tags": [
+        "Full-Stack Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 42,
+      "source": "wellfound",
+      "title": "Software Engineer II (Frontend)",
+      "company": "Loopr AI",
+      "location": "Pune",
+      "location_tags": [
+        "Pune"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 70,
+      "salary": "₹12L – ₹15L • 0.1% – 0.2%",
+      "posted_at": "2026-10-27",
+      "job_url": "https://wellfound.com/jobs/4897494-software-engineer-ii-frontend-clone",
+      "apply_url": "https://wellfound.com/jobs/4897494-software-engineer-ii-frontend-clone",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Pune",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 43,
+      "source": "wellfound",
+      "title": "Full Stack Developer — MERN Stack",
+      "company": "ValarDigital",
+      "location": "Pune",
+      "location_tags": [
+        "Pune"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 65,
+      "salary": "₹8L – ₹14L",
+      "posted_at": "2026-11-05",
+      "job_url": "https://wellfound.com/jobs/4995189-full-stack-developer-mern-stack",
+      "apply_url": "https://wellfound.com/jobs/4995189-full-stack-developer-mern-stack",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Pune",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Full-Stack Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 44,
+      "source": "himalayas",
+      "title": "Front End Engineer",
+      "company": "Omnistrate",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "stretch_2yr",
+      "match_score": 60,
+      "salary": "",
+      "posted_at": "2026-12-15",
+      "job_url": "https://himalayas.app/companies/omnistrate/jobs/front-end-engineer",
+      "apply_url": "https://himalayas.app/companies/omnistrate/jobs/front-end-engineer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_stretch(2.0-5.0)"
+      ],
+      "tags": [
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "UI-Engineer",
+        "Web-Developer",
+        "Software-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 45,
+      "source": "himalayas",
+      "title": "Frontend Developer",
+      "company": "TexAu",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "stretch_2yr",
+      "match_score": 60,
+      "salary": "",
+      "posted_at": "2026-12-22",
+      "job_url": "https://himalayas.app/companies/texau/jobs/frontend-developer",
+      "apply_url": "https://himalayas.app/companies/texau/jobs/frontend-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "React-Developer",
+        "Web-Developer",
+        "Desktop-Application-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 46,
+      "source": "wellfound",
+      "title": "Frontend Developer ",
+      "company": "Artefact",
+      "location": "Pune",
+      "location_tags": [
+        "Pune"
+      ],
+      "experience": "Not specified",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 60,
+      "salary": "",
+      "posted_at": "2025-06-20",
+      "job_url": "https://wellfound.com/jobs/3323137-frontend-developer",
+      "apply_url": "https://wellfound.com/jobs/3323137-frontend-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "location_match:Pune",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 47,
+      "source": "wellfound",
+      "title": "Frontend Developer (AI)",
+      "company": "Emplay",
+      "location": "Bengaluru (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 60,
+      "salary": "₹8L – ₹10L • No equity",
+      "posted_at": "2026-09-22",
+      "job_url": "https://wellfound.com/jobs/4751195-frontend-developer-ai",
+      "apply_url": "https://wellfound.com/jobs/4751195-frontend-developer-ai",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 48,
+      "source": "wellfound",
+      "title": "Frontend Developer (Next.js & Redux)",
+      "company": "Saral Recruitments",
+      "location": "New Delhi (Remote: India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 60,
+      "salary": "₹10,000 – ₹15,000 • No equity",
+      "posted_at": "2026-09-10",
+      "job_url": "https://wellfound.com/jobs/4697809-frontend-developer-next-js-redux",
+      "apply_url": "https://wellfound.com/jobs/4697809-frontend-developer-next-js-redux",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "internship"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 49,
+      "source": "himalayas",
+      "title": "Developer- React JS  - Offshore",
+      "company": "Photon",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-02",
+      "job_url": "https://himalayas.app/companies/photon/jobs/developer-react-js-offshore",
+      "apply_url": "https://himalayas.app/companies/photon/jobs/developer-react-js-offshore?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "React-Developer",
+        "Web-Developer",
+        "JavaScript-Developer",
+        "Frontend-Engineer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "Desenvolvedor-ReactJS",
+        "React-Frontend-Engineer",
+        "Frontend-Developer-(React)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 50,
+      "source": "himalayas",
+      "title": "Developer- React JS  - Offshore",
+      "company": "Photon Interactive UK Limited",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-11-19",
+      "job_url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/developer-react-js-offshore",
+      "apply_url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/developer-react-js-offshore?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "React-Developer",
+        "Web-Developer",
+        "UI-Engineer",
+        "Software-Engineer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "Desenvolvedor-ReactJS",
+        "React-Frontend-Engineer",
+        "Frontend-Developer-(React)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 51,
+      "source": "himalayas",
+      "title": "Front-end Engineer (CSS, Vanilla JS, React)",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-11-29",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/front-end-engineer-css-vanilla-js-react",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/front-end-engineer-css-vanilla-js-react?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "React-Developer",
+        "UI-Engineer",
+        "Web-Developer",
+        "Web-Frontend-Engineer",
+        "React-Frontend-Engineer",
+        "Front-End-Software-Engineer",
+        "Frontend-Web-Software-Engineer",
+        "Frontend-React-Developer",
+        "UI-Frontend-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 52,
+      "source": "himalayas",
+      "title": "Full Stack (Python & React) Developer",
+      "company": "Hivex",
+      "location": "Worldwide Remote",
+      "location_tags": [
+        "Remote (Worldwide)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-06",
+      "job_url": "https://himalayas.app/companies/hivex/jobs/full-stack-python-react-developer-880151218",
+      "apply_url": "https://himalayas.app/companies/hivex/jobs/full-stack-python-react-developer-880151218?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_worldwide",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Full-Stack-Developer-(JavaScript-Python)",
+        "Full-Stack-Python-Developer",
+        "Python-Fullstack-Engineer",
+        "Full-Stack-Python-Development",
+        "Full-Stack-Developer",
+        "Python-Developer",
+        "React-Developer",
+        "Backend-Engineer",
+        "Front-End-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 53,
+      "source": "himalayas",
+      "title": "Full-Stack Node.js & React Developer",
+      "company": "Human Power BG",
+      "location": "Worldwide Remote",
+      "location_tags": [
+        "Remote (Worldwide)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-11-20",
+      "job_url": "https://himalayas.app/companies/human-power-bg/jobs/full-stack-node-js-react-developer",
+      "apply_url": "https://himalayas.app/companies/human-power-bg/jobs/full-stack-node-js-react-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_worldwide",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Full-Stack-Developer",
+        "Full-Stack-Engineer",
+        "NodeJS-Developer",
+        "React-Developer",
+        "Software-Developer",
+        "Full-Stack-Developer-React-Node.Js",
+        "Node.Js-Full-Stack-Developer",
+        "Full-Stack-JavaScript-Developer",
+        "Full-Stack-Developer-(JavaScript-React-Node.Js)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 54,
+      "source": "himalayas",
+      "title": "Middle React Developer",
+      "company": "Hivex",
+      "location": "Worldwide Remote",
+      "location_tags": [
+        "Remote (Worldwide)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-10",
+      "job_url": "https://himalayas.app/companies/hivex/jobs/middle-react-developer-6818943107",
+      "apply_url": "https://himalayas.app/companies/hivex/jobs/middle-react-developer-6818943107?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_worldwide",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "React-Developer",
+        "Web-Developer",
+        "Frontend-Engineer",
+        "UI-Developer",
+        "Middle-Developer",
+        "React-Frontend-Engineer",
+        "Frontend-Developer-(React)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 55,
+      "source": "himalayas",
+      "title": "Node + React + Nest.JS",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-11-30",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/node-react-nest-js",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/node-react-nest-js?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "NestJS-Engineer",
+        "Backend-Engineer",
+        "Full-Stack-Developer",
+        "Software-Engineer",
+        "NodeJS-Developer",
+        "React-Developer",
+        "NestJS",
+        "NestJS-Developer",
+        "Full-Stack-NestJS-Developer",
+        "NodeJS",
+        "Node.Js-Development",
+        "MongoDB-React-Node.Js-Developer",
+        "Full-Stack-Developer-React-Node.Js"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 56,
+      "source": "himalayas",
+      "title": "React (Three.js) developer",
+      "company": "Hivex",
+      "location": "Worldwide Remote",
+      "location_tags": [
+        "Remote (Worldwide)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-11",
+      "job_url": "https://himalayas.app/companies/hivex/jobs/react-three-js-developer-5301128803",
+      "apply_url": "https://himalayas.app/companies/hivex/jobs/react-three-js-developer-5301128803?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_worldwide",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "React-Developer",
+        "Front-End-Developer",
+        "Three.Js-Developer",
+        "Web-Developer",
+        "JavaScript-Developer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "3D-Web-Developer",
+        "React-Engineer",
+        "Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 57,
+      "source": "himalayas",
+      "title": "React Developer",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-11-30",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-developer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "React-Developer",
+        "Front-End-Developer",
+        "React-Engineer",
+        "JavaScript-Developer",
+        "Web-Developer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "React-Software-Engineer",
+        "React-TypeScript-Developer",
+        "Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 58,
+      "source": "himalayas",
+      "title": "React Full Stack Developer",
+      "company": "Rezifi",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "INR 2000000-3000000 annual",
+      "posted_at": "2026-12-19",
+      "job_url": "https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer",
+      "apply_url": "https://himalayas.app/companies/rezifi/jobs/react-full-stack-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Full-Stack-Developer-React-Node.Js",
+        "Full-Stack-Developer-(JavaScript-React-Node.Js)",
+        "Full-Stack-Developer",
+        "Full-Stack-Engineer-React-Node.Js",
+        "Developer",
+        "Full-Stack-Engineer",
+        "React-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 59,
+      "source": "himalayas",
+      "title": "React JS Developer",
+      "company": "iCore",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-26",
+      "job_url": "https://himalayas.app/companies/icorepioneer/jobs/react-js-developer",
+      "apply_url": "https://himalayas.app/companies/icorepioneer/jobs/react-js-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "React-Developer",
+        "Front-End-Developer",
+        "Frontend-Engineer",
+        "Web-Developer",
+        "UI-Engineer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "React-Frontend-Engineer",
+        "React-Software-Engineer",
+        "React-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 60,
+      "source": "himalayas",
+      "title": "React js Developer",
+      "company": "Esyconnect",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-13",
+      "job_url": "https://himalayas.app/companies/esyconnect/jobs/react-js-developer",
+      "apply_url": "https://himalayas.app/companies/esyconnect/jobs/react-js-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "React-Developer",
+        "Web-Developer",
+        "JavaScript-Developer",
+        "Frontend-Engineer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "React-Frontend-Engineer",
+        "React-Software-Engineer",
+        "React-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 61,
+      "source": "himalayas",
+      "title": "React.JS - Mumbai",
+      "company": "Fastjobs.io",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-21",
+      "job_url": "https://himalayas.app/companies/fastjobs-io/jobs/react-js-mumbai",
+      "apply_url": "https://himalayas.app/companies/fastjobs-io/jobs/react-js-mumbai?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Frontend-Engineer",
+        "React-Developer",
+        "Web-Developer",
+        "JavaScript-Developer",
+        "React-Frontend-Developer",
+        "React",
+        "React-Software-Engineer",
+        "React-UI-Development",
+        "React-Frontend-Engineer",
+        "React-Engineer",
+        "Frontend-React-Developer",
+        "Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 62,
+      "source": "himalayas",
+      "title": "React.js / Svelte Engineer - Remote Job",
+      "company": "EnthuZiastic",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-18",
+      "job_url": "https://himalayas.app/companies/enthuziastic/jobs/react-js-svelte-engineer-remote-job",
+      "apply_url": "https://himalayas.app/companies/enthuziastic/jobs/react-js-svelte-engineer-remote-job?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Frontend-Engineer",
+        "JavaScript-Developer",
+        "Web-Developer",
+        "React-Frontend-Engineer",
+        "Frontend-Developer-(React)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 63,
+      "source": "himalayas",
+      "title": "React.js Developer",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-11-30",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-js-developer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/react-js-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "React-Developer",
+        "Front-End-Developer",
+        "UI-Developer",
+        "Web-Developer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "React-Software-Engineer",
+        "React-Frontend-Engineer",
+        "React-Engineer",
+        "Desenvolvedor-ReactJS"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 64,
+      "source": "himalayas",
+      "title": "UI  React Developer",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-11-30",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ui-react-developer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ui-react-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "React-Developer",
+        "UI-Developer",
+        "Web-Developer",
+        "JavaScript-Developer",
+        "React-UI-Development",
+        "UI-Frontend-Developer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "React-Frontend-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 65,
+      "source": "himalayas",
+      "title": "Web Developer - JavaScript/Node JS/React",
+      "company": "Hemitz Media Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-11-30",
+      "job_url": "https://himalayas.app/companies/hemitz-media-pvt-ltd/jobs/web-developer-javascript-node-js-react",
+      "apply_url": "https://himalayas.app/companies/hemitz-media-pvt-ltd/jobs/web-developer-javascript-node-js-react?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Web-Developer",
+        "Full-Stack-Engineer",
+        "Front-End-Developer",
+        "Backend-Engineer",
+        "Software-Engineer",
+        "JavaScript-Web-Developer",
+        "JavaScript-Developer",
+        "React-Developer",
+        "NodeJS-Developer",
+        "React-Frontend-Developer",
+        "Frontend-React-Developer",
+        "Full-Stack-Developer-React-Node.Js",
+        "Full-Stack-Developer-(JavaScript-React-Node.Js)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 66,
+      "source": "himalayas",
+      "title": "WordPress and React Developer",
+      "company": "PrettyWP",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 55,
+      "salary": "",
+      "posted_at": "2026-12-13",
+      "job_url": "https://himalayas.app/companies/prettywp/jobs/wordpress-and-react-developer",
+      "apply_url": "https://himalayas.app/companies/prettywp/jobs/wordpress-and-react-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "WordPress-Developer",
+        "React-Developer",
+        "Front-End-Developer",
+        "Full-Stack-Developer",
+        "Web-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 67,
+      "source": "himalayas",
+      "title": "Front End Developer",
+      "company": "Toplent",
+      "location": "Remote (Indonesia)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-12-12",
+      "job_url": "https://himalayas.app/companies/toplent/jobs/front-end-developer-63737827",
+      "apply_url": "https://himalayas.app/companies/toplent/jobs/front-end-developer-63737827?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Vue.Js-Developer",
+        "Web-Developer",
+        "Frontend-Engineer",
+        "UI-Developer",
+        "Frontend-Development",
+        "UI-Frontend-Developer",
+        "Frontend-Web-Development",
+        "Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 68,
+      "source": "himalayas",
+      "title": "Front End Developer",
+      "company": "PT.Bina Kompetisi Indonesia",
+      "location": "Remote (Indonesia)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-12-21",
+      "job_url": "https://himalayas.app/companies/pt-bina-kompetisi-indonesia/jobs/front-end-developer",
+      "apply_url": "https://himalayas.app/companies/pt-bina-kompetisi-indonesia/jobs/front-end-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Frontend-Engineer",
+        "Mobile-Application-Developer",
+        "Web-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 69,
+      "source": "himalayas",
+      "title": "Front End Engineer - Remote",
+      "company": "EventMobi",
+      "location": "Remote (Argentina, Brazil, Colombia, India, Mexico...)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "CAD 40000-65000 annual",
+      "posted_at": "2026-11-21",
+      "job_url": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253",
+      "apply_url": "https://himalayas.app/companies/eventmobi/jobs/front-end-engineer-remote-8423163253?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend-Engineer-(Angular-TypeScript)",
+        "Frontend-Development",
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "Web-Developer",
+        "UI-Engineer",
+        "Web-Frontend-Engineer",
+        "Front-End-Software-Engineer",
+        "Frontend-Developer-(React)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 70,
+      "source": "himalayas",
+      "title": "Frontend Developer",
+      "company": "Novocall",
+      "location": "Remote (Indonesia)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-12-02",
+      "job_url": "https://himalayas.app/companies/novocall/jobs/frontend-developer",
+      "apply_url": "https://himalayas.app/companies/novocall/jobs/frontend-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend-Development",
+        "Frontend-Engineer",
+        "Web-Development",
+        "UI-Engineering",
+        "React-Developer",
+        "Front-End-Developer",
+        "Frontend-React-Developer",
+        "UI-Frontend-Developer",
+        "React-Frontend-Developer",
+        "UX-UI-Front-End-Developer",
+        "Frontend-Web-Development",
+        "Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 71,
+      "source": "himalayas",
+      "title": "Frontend Developer",
+      "company": "Ipsator",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-12-19",
+      "job_url": "https://himalayas.app/companies/ipsator/jobs/frontend-developer",
+      "apply_url": "https://himalayas.app/companies/ipsator/jobs/frontend-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Frontend-Engineer",
+        "UI-Developer",
+        "Web-Developer",
+        "React-Developer",
+        "Frontend-React-Developer",
+        "UI-Frontend-Developer",
+        "React-Frontend-Developer",
+        "Frontend-Development",
+        "UX-UI-Front-End-Developer",
+        "Frontend-Web-Development",
+        "Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 72,
+      "source": "himalayas",
+      "title": "Frontend Developer",
+      "company": "Particle41",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-11-19",
+      "job_url": "https://himalayas.app/companies/particle41/jobs/frontend-developer-2401899528",
+      "apply_url": "https://himalayas.app/companies/particle41/jobs/frontend-developer-2401899528?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend-Development",
+        "Web-Development",
+        "Software-Engineer",
+        "Fullstack-Development",
+        "UI-Engineering",
+        "Front-End-Developer",
+        "Frontend-React-Developer",
+        "UI-Frontend-Developer",
+        "React-Frontend-Developer",
+        "Frontend-Engineer",
+        "UX-UI-Front-End-Developer",
+        "Frontend-Web-Development"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 73,
+      "source": "himalayas",
+      "title": "Frontend Developer (Vue.js) | Offshore",
+      "company": "Photon",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-12-01",
+      "job_url": "https://himalayas.app/companies/photon/jobs/frontend-developer-vue-js-offshore",
+      "apply_url": "https://himalayas.app/companies/photon/jobs/frontend-developer-vue-js-offshore?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Vue.Js-Developer",
+        "Frontend-Engineer",
+        "Web-Development",
+        "JavaScript-Developer",
+        "Vue.Js-Frontend-Developer",
+        "Frontend-Vue.Js-Engineer",
+        "VueJS-Developer",
+        "UI-Frontend-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 74,
+      "source": "himalayas",
+      "title": "Frontend Developer (Vue.js) | Offshore",
+      "company": "Photon Interactive UK Limited",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-12-24",
+      "job_url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/frontend-developer-vue-js-offshore",
+      "apply_url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/frontend-developer-vue-js-offshore?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Frontend-Engineer",
+        "Web-Developer",
+        "UI-Engineer",
+        "JavaScript-Developer",
+        "Vue.Js-Frontend-Developer",
+        "Frontend-Vue.Js-Engineer",
+        "VueJS-Developer",
+        "Vue.Js-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 75,
+      "source": "himalayas",
+      "title": "Frontend Developer - Fully Remote | Upto $85/hr",
+      "company": "Mercor",
+      "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina...)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "USD 85-85 hourly",
+      "posted_at": "2026-12-18",
+      "job_url": "https://himalayas.app/companies/mercor/jobs/frontend-developer-fully-remote-upto-85-hr-583038830",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/frontend-developer-fully-remote-upto-85-hr-583038830?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend-Development",
+        "Front-End-Developer",
+        "Frontend-Engineer",
+        "UI-Engineer",
+        "Web-Developer",
+        "Frontend-React-Developer",
+        "React-Frontend-Developer",
+        "UI-Frontend-Developer",
+        "Frontend-Developer-(React)"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 76,
+      "source": "himalayas",
+      "title": "Frontend Engineer (India)",
+      "company": "Aidaptive",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-12-01",
+      "job_url": "https://himalayas.app/companies/aidaptive/jobs/frontend-engineer-india",
+      "apply_url": "https://himalayas.app/companies/aidaptive/jobs/frontend-engineer-india?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "UI-Engineer",
+        "Web-Developer",
+        "JavaScript-Developer",
+        "Web-Frontend-Engineer",
+        "Front-End-Software-Engineer",
+        "React-Frontend-Engineer",
+        "Frontend-Web-Software-Engineer",
+        "UI-Frontend-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 77,
+      "source": "himalayas",
+      "title": "Frontend Engineer - AI Coding Expert",
+      "company": "Mercor",
+      "location": "Remote (Albania, Algeria, Angola, Antigua and Barbuda, Argentina...)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "USD 85-85 hourly",
+      "posted_at": "2026-12-01",
+      "job_url": "https://himalayas.app/companies/mercor/jobs/frontend-engineer-ai-coding-expert",
+      "apply_url": "https://himalayas.app/companies/mercor/jobs/frontend-engineer-ai-coding-expert?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "Web-Developer",
+        "UI-Engineer",
+        "Software-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 78,
+      "source": "himalayas",
+      "title": "Frontend Web Developer",
+      "company": "Rezifi",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "INR 2000000-3000000 annual",
+      "posted_at": "2026-12-19",
+      "job_url": "https://himalayas.app/companies/rezifi/jobs/frontend-web-developer",
+      "apply_url": "https://himalayas.app/companies/rezifi/jobs/frontend-web-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Front-End-Developer",
+        "Frontend-Web-Development",
+        "Web-Frontend-Engineer",
+        "Frontend-Web-Software-Engineer",
+        "Frontend-React-Developer",
+        "Frontend-Development",
+        "React-Frontend-Developer",
+        "UI-Frontend-Developer",
+        "Frontend-Engineer",
+        "Web-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 79,
+      "source": "himalayas",
+      "title": "Middle Frontend Engineer",
+      "company": "NodeShift",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-12-22",
+      "job_url": "https://himalayas.app/companies/nodeshift/jobs/middle-frontend-engineer-9253895275",
+      "apply_url": "https://himalayas.app/companies/nodeshift/jobs/middle-frontend-engineer-9253895275?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Frontend-Engineer",
+        "Front-End-Developer",
+        "Web-Developer",
+        "Software-Engineer",
+        "Full-Stack-Engineer",
+        "Web-Frontend-Engineer",
+        "Front-End-Software-Engineer",
+        "Frontend-Web-Software-Engineer",
+        "React-Frontend-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 80,
+      "source": "himalayas",
+      "title": "UI Frontend Developer",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "2026-11-30",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ui-frontend-developer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/ui-frontend-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "UI-Frontend-Developer",
+        "Front-End-Developer",
+        "UI-Developer",
+        "Frontend-Engineer",
+        "Web-Developer",
+        "UX-UI-Front-End-Developer",
+        "UI-UX-Developer",
+        "Frontend-React-Developer",
+        "UI-UX-Front-End-Engineering",
+        "React-Frontend-Developer",
+        "Frontend-Designer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 81,
+      "source": "wellfound",
+      "title": "Frontend Developer",
+      "company": "Loxala",
+      "location": "Remote (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 50,
+      "salary": "$120k – $140k • No equity",
+      "posted_at": "2026-12-17",
+      "job_url": "https://wellfound.com/jobs/4262832-frontend-developer",
+      "apply_url": "https://wellfound.com/jobs/4262832-frontend-developer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 82,
+      "source": "wellfound",
+      "title": "Frontend Engineer",
+      "company": "Dinari",
+      "location": "San Mateo (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 50,
+      "salary": "$120k – $180k",
+      "posted_at": "2026-12-21",
+      "job_url": "https://wellfound.com/jobs/5377470-frontend-engineer",
+      "apply_url": "https://wellfound.com/jobs/5377470-frontend-engineer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 83,
+      "source": "wellfound",
+      "title": "Frontend Engineer",
+      "company": "EQLand Technology",
+      "location": "Palo Alto, Beverly Hills (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 50,
+      "salary": "$80k – $130k • 0.5% – 1.0%",
+      "posted_at": "2022-09-28",
+      "job_url": "https://wellfound.com/jobs/2416798-frontend-engineer",
+      "apply_url": "https://wellfound.com/jobs/2416798-frontend-engineer",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Frontend Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 84,
+      "source": "weworkremotely",
+      "title": "Front End Software Engineer, Consumer Engineering",
+      "company": "Reddit",
+      "location": "Remote (Anywhere in the World)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Not specified",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 50,
+      "salary": "",
+      "posted_at": "Fri, 04 Dec 2026",
+      "job_url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "apply_url": "https://weworkremotely.com/remote-jobs/reddit-front-end-software-engineer-consumer-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [],
+      "status": "pending"
+    },
+    {
+      "id": 85,
+      "source": "himalayas",
+      "title": "Full Stack Developer",
+      "company": "Luceats",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "",
+      "posted_at": "2026-12-01",
+      "job_url": "https://himalayas.app/companies/luceats/jobs/full-stack-developer",
+      "apply_url": "https://himalayas.app/companies/luceats/jobs/full-stack-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Full-Stack-Developer",
+        "Web-Developer",
+        "Front-End-Developer",
+        "Backend-Engineer",
+        "Mobile-Application-Developer",
+        "Full-Stack-Software-Developer",
+        "Full-Stack-Web-Developer",
+        "Full-Stack-Engineer",
+        "Fullstack-Development",
+        "Full-Stack-JavaScript-Developer",
+        "Full-Stack",
+        "Full-Stack-Web-Development"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 86,
+      "source": "himalayas",
+      "title": "Full stack web developer",
+      "company": "Albert-Learning",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "",
+      "posted_at": "2026-12-20",
+      "job_url": "https://himalayas.app/companies/albert-learning/jobs/full-stack-web-developer",
+      "apply_url": "https://himalayas.app/companies/albert-learning/jobs/full-stack-web-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Full-Stack-Developer",
+        "Full-Stack-Web-Developer",
+        "Web-Developer",
+        "Front-End-Developer",
+        "Backend-Engineer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 87,
+      "source": "himalayas",
+      "title": "Full-Stack Developer",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "",
+      "posted_at": "2026-11-29",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/full-stack-developer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/full-stack-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Full-Stack-Developer",
+        "Front-End-Developer",
+        "Backend-Engineer",
+        "Software-Developer",
+        "Web-Developer",
+        "Full-Stack-Software-Developer",
+        "Full-Stack-Web-Developer",
+        "Full-Stack-Engineer",
+        "Fullstack-Development",
+        "Full-Stack-JavaScript-Developer",
+        "Full-Stack",
+        "Full-Stack-Web-Development"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 88,
+      "source": "himalayas",
+      "title": "Javascript Web Developer",
+      "company": "PradeepIT Consulting Services Pvt Ltd",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "",
+      "posted_at": "2026-11-29",
+      "job_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/javascript-web-developer",
+      "apply_url": "https://himalayas.app/companies/pradeepit-consulting-services-pvt-ltd/jobs/javascript-web-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "JavaScript-Developer",
+        "Web-Developer",
+        "Front-End-Developer",
+        "NodeJS-Developer",
+        "Software-Developer",
+        "JavaScript-Web-Developer",
+        "JavaScript-Development",
+        "Web-Development-Engineer",
+        "JavaScript-TypeScript-Developer",
+        "Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 89,
+      "source": "himalayas",
+      "title": "Remote Web Developer & CMS Specialist",
+      "company": "AlTaqadum AlMustamer IT Consult",
+      "location": "Remote (Egypt, India, Pakistan)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "USD 150-200 monthly",
+      "posted_at": "2026-12-23",
+      "job_url": "https://himalayas.app/companies/altaqadum-almustamer-it-consult/jobs/remote-web-developer-cms-specialist",
+      "apply_url": "https://himalayas.app/companies/altaqadum-almustamer-it-consult/jobs/remote-web-developer-cms-specialist?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Web-Developer",
+        "CMS-Specialist",
+        "E-Commerce-Developer",
+        "Front-End-Developer",
+        "WordPress-Developer",
+        "CMS-Developer",
+        "Web-Content-CMS-Specialist",
+        "freelance-web-developer",
+        "Developer",
+        "PHP-Developer",
+        "Web-Development"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 90,
+      "source": "himalayas",
+      "title": "SEO and Web Dev Specialist",
+      "company": "Hyre",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "",
+      "posted_at": "2026-11-19",
+      "job_url": "https://himalayas.app/companies/hyre/jobs/seo-and-web-dev-specialist-7182488561",
+      "apply_url": "https://himalayas.app/companies/hyre/jobs/seo-and-web-dev-specialist-7182488561?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "SEO-Specialist",
+        "Web-Developer",
+        "Web-Specialist"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 91,
+      "source": "himalayas",
+      "title": "WordPress Web Developer",
+      "company": "Snapscale",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "",
+      "posted_at": "2026-10-31",
+      "job_url": "https://himalayas.app/companies/snapscale/jobs/wordpress-web-developer",
+      "apply_url": "https://himalayas.app/companies/snapscale/jobs/wordpress-web-developer?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "WordPress-Developer",
+        "Web-Developer",
+        "Front-End-Developer"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 92,
+      "source": "himalayas",
+      "title": "WordPress Web Developer, Freelance, Work From Home",
+      "company": "Odindo Global Private Limited",
+      "location": "Remote (India)",
+      "location_tags": [
+        "Remote (India/Global)"
+      ],
+      "experience": "Mid-level",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "",
+      "posted_at": "2026-12-11",
+      "job_url": "https://himalayas.app/companies/odindo-global-private-limited/jobs/wordpress-web-developer-freelance-work-from-home",
+      "apply_url": "https://himalayas.app/companies/odindo-global-private-limited/jobs/wordpress-web-developer-freelance-work-from-home?utm_source=api",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_restriction_allows_india",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "WordPress-Developer",
+        "Web-Developer",
+        "Freelance-Developer",
+        "Front-End-Developer",
+        "Freelance-WordPress-Developer",
+        "WordPress-Freelancer",
+        "freelance-web-developer",
+        "Freelance-Web-Development"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 93,
+      "source": "remoteok",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "Worldwide Remote",
+      "location_tags": [
+        "Remote (Worldwide)"
+      ],
+      "experience": "Not specified",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 45,
+      "salary": "",
+      "posted_at": "2026-12-26",
+      "job_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "requires_login": false,
+      "match_reasons": [
+        "remote_worldwide",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end",
+        "infosec",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "quality assurance",
+        "finance",
+        "java",
+        "postgres",
+        "typescript",
+        "api",
+        "ops",
+        "sys admin",
+        "medical",
+        "engineer",
+        "backend",
+        "digital nomad"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 94,
+      "source": "wellfound",
+      "title": "Full-Stack Developer (TypeScript / Next.js / Supabase)",
+      "company": "ISFY",
+      "location": "Miami (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "2+ years",
+      "fit_tier": "stretch_2yr",
+      "match_score": 45,
+      "salary": "$40k – $90k • No equity",
+      "posted_at": "2026-11-26",
+      "job_url": "https://wellfound.com/jobs/5138149-full-stack-developer-typescript-next-js-supabase",
+      "apply_url": "https://wellfound.com/jobs/5138149-full-stack-developer-typescript-next-js-supabase",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_stretch(2.0-+)"
+      ],
+      "tags": [
+        "Full-Stack Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": 95,
+      "source": "wellfound",
+      "title": "Founding Frontend Engineer (Apply on the link in description)",
+      "company": "evaluLabs",
+      "location": "Bengaluru (Remote: Remote)",
+      "location_tags": [
+        "Remote (Check Eligibility)"
+      ],
+      "experience": "Not specified",
+      "fit_tier": "unspecified_non_senior",
+      "match_score": 40,
+      "salary": "₹12L – ₹16L • No equity",
+      "posted_at": "2026-12-22",
+      "job_url": "https://wellfound.com/jobs/5382198-founding-frontend-engineer-apply-on-the-link-in-description",
+      "apply_url": "https://wellfound.com/jobs/5382198-founding-frontend-engineer-apply-on-the-link-in-description",
+      "requires_login": true,
+      "match_reasons": [
+        "remote_unspecified_region",
+        "exp_not_stated_non_senior"
+      ],
+      "tags": [
+        "Software Engineer",
+        "full-time"
+      ],
+      "status": "pending"
+    }
+  ]
+}
